@@ -2,7 +2,7 @@
 
 ### GET `"/groups_users/by_evaluator/#{user_id}.json`
 
-Intended to populate the assignments list view from [Issue #6](https://github.com/21pstem/OfflineWebApp/issues/6).
+Intended to populate the assignments list view from [Issue #6](https://github.com/21pstem/OfflineWebApp/issues/6). Mockup images are posted on the issue page.
 
 Returns all evaluation assignments for the user_id passed in as a param. Assignments are embedded in the JSON response, with the key, "data." 
 
