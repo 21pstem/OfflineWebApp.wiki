@@ -1,4 +1,5 @@
-##Evaluation Assignments
+## Evaluation Assignments
+
 ### GET `"/groups_users/by_evaluator/#{user_id}.json`
 
 Intended to populate the assignments list view from [Issue #6](https://github.com/21pstem/OfflineWebApp/issues/6).
